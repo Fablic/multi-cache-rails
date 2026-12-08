@@ -1,5 +1,5 @@
 module MultiCache
   module Rails
-    VERSION = '5.3.0'
+    VERSION = '8.1.0'
   end
 end
